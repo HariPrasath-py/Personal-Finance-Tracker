@@ -1,0 +1,170 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ------------------------< com.finance:tracker >-------------------------
+[INFO] Building tracker 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.3.2:clean (default-clean) @ tracker ---
+[INFO] Deleting D:\programming\Personal Finance Tracker\backend\target
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ tracker ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ tracker ---
+[INFO] Changes detected - recompiling the module! :source
+[INFO] Compiling 21 source files with javac [debug release 17] to target\classes
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /D:/programming/Personal Finance Tracker/backend/src/main/java/com/finance/tracker/service/TransactionService.java:[24,55] cannot find symbol
+  symbol:   method getId()
+  location: variable user of type com.finance.tracker.entity.User
+[ERROR] /D:/programming/Personal Finance Tracker/backend/src/main/java/com/finance/tracker/service/TransactionService.java:[30,20] cannot find symbol
+  symbol:   method setUser(com.finance.tracker.entity.User)
+  location: variable transaction of type com.finance.tracker.entity.Transaction
+[ERROR] /D:/programming/Personal Finance Tracker/backend/src/main/java/com/finance/tracker/service/ReportService.java:[29,81] cannot find symbol
+  symbol:   method getId()
+  location: variable user of type com.finance.tracker.entity.User
+[ERROR] /D:/programming/Personal Finance Tracker/backend/src/main/java/com/finance/tracker/service/ReportService.java:[32,47] cannot find symbol
+  symbol:   method getCategory()
+  location: variable t of type com.finance.tracker.entity.Transaction
+[ERROR] /D:/programming/Personal Finance Tracker/backend/src/main/java/com/finance/tracker/service/ReportService.java:[33,22] invalid method reference
+  cannot find symbol
+    symbol:   method getAmount()
+    location: class com.finance.tracker.entity.Transaction
+[ERROR] /D:/programming/Personal Finance Tracker/backend/src/main/java/com/finance/tracker/service/ReportService.java:[37,48] cannot find symbol
+  symbol:   method getCategory()
+  location: variable t of type com.finance.tracker.entity.Transaction
+[ERROR] /D:/programming/Personal Finance Tracker/backend/src/main/java/com/finance/tracker/service/ReportService.java:[38,22] invalid method reference
+  cannot find symbol
+    symbol:   method getAmount()
+    location: class com.finance.tracker.entity.Transaction
+[ERROR] /D:/programming/Personal Finance Tracker/backend/src/main/java/com/finance/tracker/service/ReportService.java:[42,48] cannot find symbol
+  symbol:   method getCategory()
+  location: variable t of type com.finance.tracker.entity.Transaction
+[ERROR] /D:/programming/Personal Finance Tracker/backend/src/main/java/com/finance/tracker/service/ReportService.java:[45,62] invalid method reference
+  cannot find symbol
+    symbol:   method getAmount()
+    location: class com.finance.tracker.entity.Transaction
+[ERROR] /D:/programming/Personal Finance Tracker/backend/src/main/java/com/finance/tracker/service/UserService.java:[20,50] cannot find symbol
+  symbol:   method getUsername()
+  location: variable request of type com.finance.tracker.dto.AuthRequest
+[ERROR] /D:/programming/Personal Finance Tracker/backend/src/main/java/com/finance/tracker/service/UserService.java:[24,33] cannot find symbol
+  symbol:   method getUsername()
+  location: variable request of type com.finance.tracker.dto.AuthRequest
+[ERROR] /D:/programming/Personal Finance Tracker/backend/src/main/java/com/finance/tracker/service/UserService.java:[25,56] cannot find symbol
+  symbol:   method getPassword()
+  location: variable request of type com.finance.tracker.dto.AuthRequest
+[ERROR] /D:/programming/Personal Finance Tracker/backend/src/main/java/com/finance/tracker/service/UserService.java:[26,30] cannot find symbol
+  symbol:   method getEmail()
+  location: variable request of type com.finance.tracker.dto.AuthRequest
+[ERROR] /D:/programming/Personal Finance Tracker/backend/src/main/java/com/finance/tracker/service/CategoryService.java:[24,52] cannot find symbol
+  symbol:   method getId()
+  location: variable user of type com.finance.tracker.entity.User
+[ERROR] /D:/programming/Personal Finance Tracker/backend/src/main/java/com/finance/tracker/service/CategoryService.java:[30,17] cannot find symbol
+  symbol:   method setUser(com.finance.tracker.entity.User)
+  location: variable category of type com.finance.tracker.entity.Category
+[ERROR] /D:/programming/Personal Finance Tracker/backend/src/main/java/com/finance/tracker/security/UserDetailsServiceImpl.java:[22,75] cannot find symbol
+  symbol:   method getUsername()
+  location: variable user of type com.finance.tracker.entity.User
+[ERROR] /D:/programming/Personal Finance Tracker/backend/src/main/java/com/finance/tracker/security/UserDetailsServiceImpl.java:[22,95] cannot find symbol
+  symbol:   method getPassword()
+  location: variable user of type com.finance.tracker.entity.User
+[ERROR] /D:/programming/Personal Finance Tracker/backend/src/main/java/com/finance/tracker/controller/AuthController.java:[36,64] cannot find symbol
+  symbol:   method getUsername()
+  location: variable request of type com.finance.tracker.dto.AuthRequest
+[ERROR] /D:/programming/Personal Finance Tracker/backend/src/main/java/com/finance/tracker/controller/AuthController.java:[36,87] cannot find symbol
+  symbol:   method getPassword()
+  location: variable request of type com.finance.tracker.dto.AuthRequest
+[ERROR] /D:/programming/Personal Finance Tracker/backend/src/main/java/com/finance/tracker/controller/AuthController.java:[37,59] cannot find symbol
+  symbol:   method getUsername()
+  location: variable request of type com.finance.tracker.dto.AuthRequest
+[ERROR] /D:/programming/Personal Finance Tracker/backend/src/main/java/com/finance/tracker/controller/AuthController.java:[38,34] constructor AuthResponse in class com.finance.tracker.dto.AuthResponse cannot be applied to given types;
+  required: no arguments
+  found:    java.lang.String
+  reason: actual and formal argument lists differ in length
+[INFO] 21 errors 
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  6.558 s
+[INFO] Finished at: 2026-01-06T20:34:20+05:30
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.11.0:compile (default-compile) on project tracker: Compilation failure: Compilation failure: 
+[ERROR] /D:/programming/Personal Finance Tracker/backend/src/main/java/com/finance/tracker/service/TransactionService.java:[24,55] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable user of type com.finance.tracker.entity.User
+[ERROR] /D:/programming/Personal Finance Tracker/backend/src/main/java/com/finance/tracker/service/TransactionService.java:[30,20] cannot find symbol
+[ERROR]   symbol:   method setUser(com.finance.tracker.entity.User)
+[ERROR]   location: variable transaction of type com.finance.tracker.entity.Transaction
+[ERROR] /D:/programming/Personal Finance Tracker/backend/src/main/java/com/finance/tracker/service/ReportService.java:[29,81] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable user of type com.finance.tracker.entity.User
+[ERROR] /D:/programming/Personal Finance Tracker/backend/src/main/java/com/finance/tracker/service/ReportService.java:[32,47] cannot find symbol
+[ERROR]   symbol:   method getCategory()
+[ERROR]   location: variable t of type com.finance.tracker.entity.Transaction
+[ERROR] /D:/programming/Personal Finance Tracker/backend/src/main/java/com/finance/tracker/service/ReportService.java:[33,22] invalid method reference
+[ERROR]   cannot find symbol
+[ERROR]     symbol:   method getAmount()
+[ERROR]     location: class com.finance.tracker.entity.Transaction
+[ERROR] /D:/programming/Personal Finance Tracker/backend/src/main/java/com/finance/tracker/service/ReportService.java:[37,48] cannot find symbol
+[ERROR]   symbol:   method getCategory()
+[ERROR]   location: variable t of type com.finance.tracker.entity.Transaction
+[ERROR] /D:/programming/Personal Finance Tracker/backend/src/main/java/com/finance/tracker/service/ReportService.java:[38,22] invalid method reference
+[ERROR]   cannot find symbol
+[ERROR]     symbol:   method getAmount()
+[ERROR]     location: class com.finance.tracker.entity.Transaction
+[ERROR] /D:/programming/Personal Finance Tracker/backend/src/main/java/com/finance/tracker/service/ReportService.java:[42,48] cannot find symbol
+[ERROR]   symbol:   method getCategory()
+[ERROR]   location: variable t of type com.finance.tracker.entity.Transaction
+[ERROR] /D:/programming/Personal Finance Tracker/backend/src/main/java/com/finance/tracker/service/ReportService.java:[45,62] invalid method reference
+[ERROR]   cannot find symbol
+[ERROR]     symbol:   method getAmount()
+[ERROR]     location: class com.finance.tracker.entity.Transaction
+[ERROR] /D:/programming/Personal Finance Tracker/backend/src/main/java/com/finance/tracker/service/UserService.java:[20,50] cannot find symbol
+[ERROR]   symbol:   method getUsername()
+[ERROR]   location: variable request of type com.finance.tracker.dto.AuthRequest
+[ERROR] /D:/programming/Personal Finance Tracker/backend/src/main/java/com/finance/tracker/service/UserService.java:[24,33] cannot find symbol
+[ERROR]   symbol:   method getUsername()
+[ERROR]   location: variable request of type com.finance.tracker.dto.AuthRequest
+[ERROR] /D:/programming/Personal Finance Tracker/backend/src/main/java/com/finance/tracker/service/UserService.java:[25,56] cannot find symbol
+[ERROR]   symbol:   method getPassword()
+[ERROR]   location: variable request of type com.finance.tracker.dto.AuthRequest
+[ERROR] /D:/programming/Personal Finance Tracker/backend/src/main/java/com/finance/tracker/service/UserService.java:[26,30] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable request of type com.finance.tracker.dto.AuthRequest
+[ERROR] /D:/programming/Personal Finance Tracker/backend/src/main/java/com/finance/tracker/service/CategoryService.java:[24,52] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable user of type com.finance.tracker.entity.User
+[ERROR] /D:/programming/Personal Finance Tracker/backend/src/main/java/com/finance/tracker/service/CategoryService.java:[30,17] cannot find symbol
+[ERROR]   symbol:   method setUser(com.finance.tracker.entity.User)
+[ERROR]   location: variable category of type com.finance.tracker.entity.Category
+[ERROR] /D:/programming/Personal Finance Tracker/backend/src/main/java/com/finance/tracker/security/UserDetailsServiceImpl.java:[22,75] cannot find symbol
+[ERROR]   symbol:   method getUsername()
+[ERROR]   location: variable user of type com.finance.tracker.entity.User
+[ERROR] /D:/programming/Personal Finance Tracker/backend/src/main/java/com/finance/tracker/security/UserDetailsServiceImpl.java:[22,95] cannot find symbol
+[ERROR]   symbol:   method getPassword()
+[ERROR]   location: variable user of type com.finance.tracker.entity.User
+[ERROR] /D:/programming/Personal Finance Tracker/backend/src/main/java/com/finance/tracker/controller/AuthController.java:[36,64] cannot find symbol
+[ERROR]   symbol:   method getUsername()
+[ERROR]   location: variable request of type com.finance.tracker.dto.AuthRequest
+[ERROR] /D:/programming/Personal Finance Tracker/backend/src/main/java/com/finance/tracker/controller/AuthController.java:[36,87] cannot find symbol
+[ERROR]   symbol:   method getPassword()
+[ERROR]   location: variable request of type com.finance.tracker.dto.AuthRequest
+[ERROR] /D:/programming/Personal Finance Tracker/backend/src/main/java/com/finance/tracker/controller/AuthController.java:[37,59] cannot find symbol
+[ERROR]   symbol:   method getUsername()
+[ERROR]   location: variable request of type com.finance.tracker.dto.AuthRequest
+[ERROR] /D:/programming/Personal Finance Tracker/backend/src/main/java/com/finance/tracker/controller/AuthController.java:[38,34] constructor AuthResponse in class com.finance.tracker.dto.AuthResponse cannot be applied to given types;
+[ERROR]   required: no arguments
+[ERROR]   found:    java.lang.String
+[ERROR]   reason: actual and formal argument lists differ in length
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
